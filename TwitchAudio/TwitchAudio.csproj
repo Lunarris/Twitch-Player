@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project Sdk="Dalamud.NET.Sdk/15.0.0">
+  <PropertyGroup>
+    <Version>1.0.0.0</Version>
+    <Author>Lunarris</Author>
+    <Name>Twitchy Player</Name>
+    <Punchline>Listen to Twitch streams in game.</Punchline>
+    <Description>Plays the audio of a live Twitch channel while you play. Type /twitch to open the player, or /twitch followed by a channel name to start listening.</Description>
+    <RepoUrl>https://github.com/Lunarris/Twitch-Player</RepoUrl>
+    <Tags>music</Tags>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Content Include="libmpv-2.dll" Condition="Exists('libmpv-2.dll')" CopyToOutputDirectory="PreserveNewest" Visible="false" />
+  </ItemGroup>
+
+  <Target Name="WarnMissingMpv" BeforeTargets="Build" Condition="!Exists('libmpv-2.dll')">
+    <Warning Text="libmpv-2.dll is not in the project folder. The plugin will load, but it can't play audio." />
+  </Target>
+</Project>
