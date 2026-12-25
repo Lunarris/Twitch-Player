@@ -12,6 +12,7 @@
 
   <ItemGroup>
     <Content Include="libmpv-2.dll" Condition="Exists('libmpv-2.dll')" CopyToOutputDirectory="PreserveNewest" Visible="false" />
+    <Content Include="images\Twitchy.png" Link="images\icon.png" CopyToOutputDirectory="Always" />
   </ItemGroup>
 
   <Target Name="WarnMissingMpv" BeforeTargets="Build" Condition="!Exists('libmpv-2.dll')">
