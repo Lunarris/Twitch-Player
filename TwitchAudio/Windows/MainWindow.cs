@@ -13,7 +13,7 @@ public sealed class MainWindow : ThemedWindow
 
     private readonly Plugin plugin;
 
-    public MainWindow(Plugin plugin) : base("Twitchy Player###twitchaudio-main")
+    public MainWindow(Plugin plugin) : base("Twitchy###twitchaudio-main")
     {
         Flags = ImGuiWindowFlags.AlwaysAutoResize | ImGuiWindowFlags.NoScrollbar | ImGuiWindowFlags.NoScrollWithMouse;
 

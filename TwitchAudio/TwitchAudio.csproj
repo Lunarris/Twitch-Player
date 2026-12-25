@@ -3,9 +3,9 @@
   <PropertyGroup>
     <Version>1.0.0.0</Version>
     <Author>Lunarris</Author>
-    <Name>Twitchy Player</Name>
+    <Name>Twitchy</Name>
     <Punchline>Listen to Twitch streams in game.</Punchline>
-    <Description>Plays the audio of a live Twitch channel while you play. Type /twitch to open the player, or /twitch followed by a channel name to start listening.</Description>
+    <Description>Simple twitch radio player for venues using OpenGL and LibMPV to play in game.</Description>
     <RepoUrl>https://github.com/Lunarris/Twitch-Player</RepoUrl>
     <Tags>music</Tags>
   </PropertyGroup>
