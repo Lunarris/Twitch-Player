@@ -7,7 +7,7 @@ using Dalamud.Interface.Windowing;
 
 namespace TwitchAudio.Windows;
 
-public sealed class MainWindow : ThemedWindow
+public sealed class MainWindow : ColorThemedWindow
 {
     private const float ContentWidth = 270f;
 

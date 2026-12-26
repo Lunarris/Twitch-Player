@@ -7,7 +7,7 @@ using TwitchAudio.Windows.SettingsTabs;
 
 namespace TwitchAudio.Windows;
 
-public sealed class SettingsWindow : ThemedWindow
+public sealed class SettingsWindow : ColorThemedWindow
 {
     private readonly Plugin plugin;
     private readonly Configuration mutable = new();
